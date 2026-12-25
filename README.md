@@ -30,6 +30,8 @@ Just open an issue ticket, share the code, or create a pull request.
   
 If you want some extra polish you can change the systray icon: Click the `Foobar` button in the top left and navigate to `File` > `Preferences` > `Display` > `Columns UI`. Go to the `Notification area` tab and tick `Use custom icon`, then click `Select icon...` and select the file `[FOOBAR_PROFILE_DIRECTORY]\themes\eole\img\systray icons\white\uniEC4F.ico` (or any of the alternative icons in this folder).
 
+If you want my own setup (dark theme, blurred cover art backgrounds, round covers, compact title bar, no ratings, no `Visualization` tab, Last.fm play counts), copy the `eslyric-data` folder into your foobar profile directory too and import `columnsUI_eole_eepytofu.fcl` instead. For Last.fm play counts, install [Enhanced Playback Statistics](https://www.foobar2000.org/components/view/foo_enhanced_playcount) and set your username in its preferences.
+
 That's it! Enjoy your music!
 
 ## Useful to know
