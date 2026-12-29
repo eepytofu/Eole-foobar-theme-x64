@@ -2,7 +2,7 @@
 
 This is a community-maintained skin for the [foobar2000](https://www.foobar2000.org) audio player. 
 This theme requires Foobar2000 64-bit, version 2.26 or newer.
-Follow the [instructions below](https://github.com/Ottodix/Eole-foobar-theme#installation) to install it properly.
+Follow the [instructions below](#installation) to install it properly.
 
 ## Contribute to the theme
 
@@ -17,7 +17,7 @@ Just open an issue ticket, share the code, or create a pull request.
 
 0. Close foobar.
 
-1. Download this [github repository](https://github.com/Ottodix/Eole-foobar-theme/zipball/master/) and copy each folder into your foobar profile directory (`user-components-x64`, `themes`, and `milkdrop2`).
+1. Download this [github repository](https://github.com/eepytofu/Eole-foobar-theme-x64/zipball/master/) and copy each folder into your foobar profile directory (`user-components-x64`, `themes`, and `milkdrop2`).
    - STANDARD foobar2000 installation: your foobar profile directory is in here: `%AppData%\foobar2000` or `%AppData%\foobar2000-v2`
    - PORTABLE foobar2000 installation: your foobar profile directory is in a folder named "`profile`" inside your installation directory.
 
@@ -30,7 +30,7 @@ Just open an issue ticket, share the code, or create a pull request.
   
 If you want some extra polish you can change the systray icon: Click the `Foobar` button in the top left and navigate to `File` > `Preferences` > `Display` > `Columns UI`. Go to the `Notification area` tab and tick `Use custom icon`, then click `Select icon...` and select the file `[FOOBAR_PROFILE_DIRECTORY]\themes\eole\img\systray icons\white\uniEC4F.ico` (or any of the alternative icons in this folder).
 
-If you want my own setup (dark theme, blurred cover art backgrounds, round covers, compact title bar, no ratings, no `Visualization` tab, Last.fm play counts), copy the `eslyric-data` folder into your foobar profile directory too and import `columnsUI_eole_eepytofu.fcl` instead. For Last.fm play counts, install [Enhanced Playback Statistics](https://www.foobar2000.org/components/view/foo_enhanced_playcount) and set your username in its preferences.
+If you want my own setup (dark theme, blurred cover art backgrounds, round covers, compact title bar, no ratings, no `Visualization` tab, Last.fm play counts), copy the `eslyric-data` folder into your foobar profile directory too and import `columnsUI_eole_eepytofu.fcl` instead. If you are switching from an existing Eole profile, delete `[FOOBAR_PROFILE_DIRECTORY]\wsh-data\eole-settings\` while foobar is closed so the preset's layout settings apply cleanly. For Last.fm play counts, install [Enhanced Playback Statistics](https://www.foobar2000.org/components/view/foo_enhanced_playcount) and set your username in its preferences.
 
 That's it! Enjoy your music!
 
