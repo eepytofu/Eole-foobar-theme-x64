@@ -1221,7 +1221,7 @@ function on_notify_data(name, info) {
 		break;
 		case "colorsControls":
 			globalProperties.colorsControls = info;
-			window.SetProperty("GLOBAL colorsControls", globalProperties.colorsMainPanel);
+			window.SetProperty("GLOBAL colorsControls", globalProperties.colorsControls);
 			on_layout_change();
 			window.Repaint();
 		break;
@@ -1400,7 +1400,7 @@ function on_notify_data(name, info) {
 			window.Reload();
 		break;
 		case "hereIsGenreList":
-			g_genre_cache=JSON_parse(info);
+			applyGenreCacheFromJson(info);
 		break;
 		case "MainPanelState":
 			panelstate.MainPanel=info;
